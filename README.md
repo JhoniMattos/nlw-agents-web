@@ -1,46 +1,66 @@
-# NLW
+# NLW Agents
 
-Projeto frontend desenvolvido durante um evento da [Rocketseat](https://www.rocketseat.com.br/), com foco em React, roteamento e consumo de API.
+Projeto desenvolvido durante um evento da Rocketseat para demonstrar o uso de agentes inteligentes na web.
 
-## Stack principal
+## 🚀 Tecnologias
 
-- `React 19` + `TypeScript`
-- `Vite` para build e ambiente de desenvolvimento
-- `React Router DOM` para rotas
-- `TanStack Query (React Query)` para busca e cache de dados
-- `Tailwind CSS v4` + `shadcn/ui` + `Radix` para UI
-- `Biome` + `Ultracite` para padronizacao de codigo
+- **React 19.1** - Biblioteca para interfaces de usuário
+- **TypeScript 5.8** - Superset JavaScript com tipagem estática
+- **Vite 7.0** - Build tool e servidor de desenvolvimento
+- **TailwindCSS 4.1** - Framework CSS utility-first
+- **React Router Dom 7.6** - Biblioteca de roteamento
+- **TanStack React Query 5.8** - Gerenciamento de estado servidor e cache
+- **Radix UI** - Componentes primitivos acessíveis
+- **Shadcn/ui** - Sistema de componentes
+- **Lucide React** - Biblioteca de ícones
 
-## Padroes e organizacao
+## 📂 Padrões de Projeto
 
-- Estrutura por responsabilidade:
-  - `src/pages`: paginas da aplicacao
-  - `src/components`: componentes reutilizaveis
-  - `src/lib`: utilitarios
-- Composicao de providers no `App`:
-  - `QueryClientProvider` para estado de servidor
-  - `BrowserRouter` para navegacao
-- Alias de importacao com `@` apontando para `src`
+- **Component-based Architecture** - Arquitetura baseada em componentes React
+- **File-based Routing** - Roteamento baseado em arquivos com React Router
+- **Server State Management** - Gerenciamento de estado servidor com React Query
+- **Variant-based Components** - Componentes com variantes usando CVA
+- **Composition Pattern** - Padrão de composição com Radix Slot
+- **Path Aliasing** - Alias de caminhos (`@/` aponta para `src/`)
 
-## Requisitos
+## ⚙️ Configuração do Projeto
 
-- `Node.js` (versao LTS recomendada)
-- `npm`
-- API backend rodando em `http://localhost:3333` (endpoint usado: `GET /rooms`)
+### Pré-requisitos
 
-## Setup e execucao
+- Node.js (versão 18 ou superior)
+- npm ou yarn
 
-```bash
-npm install
-npm run dev
+### Instalação
+
+1. Clone o repositório
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+3. Execute o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+
+4. Acesse a aplicação em `http://localhost:5173`
+
+### Scripts Disponíveis
+
+- `npm run dev` - Inicia o servidor de desenvolvimento
+- `npm run build` - Gera build de produção
+- `npm run preview` - Preview do build de produção
+
+### Backend
+
+O projeto consome uma API que deve estar rodando na porta 3333. Certifique-se de que o backend esteja configurado e executando antes de iniciar o frontend.
+
+## 🛠️ Estrutura do Projeto
+
 ```
-
-Aplicacao local: `http://localhost:5173`
-
-## Scripts disponiveis
-
-- `npm run dev`: inicia ambiente local
-- `npm run build`: gera build de producao
-- `npm run preview`: visualiza build localmente
-- `npm run check`: verifica padroes com Ultracite/Biome
-- `npm run fix`: aplica correcoes automaticas de lint/format
+src/
+├── components/ui/    # Componentes de interface
+├── pages/           # Páginas da aplicação
+├── lib/             # Utilitários e configurações
+└── gapp.tsx          # Componente raiz
+``` 
